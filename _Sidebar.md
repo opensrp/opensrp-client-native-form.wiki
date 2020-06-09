@@ -1,6 +1,6 @@
 Introduction
 * [Home](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
-* [Getting Started](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
+* [Getting Started](https://github.com/OpenSRP/opensrp-client-native-form/wiki/Getting-Started)
 
 Form
 * [Form Specification](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
