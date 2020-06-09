@@ -3,7 +3,7 @@ Introduction
 * [Getting Started](https://github.com/OpenSRP/opensrp-client-native-form/wiki/Getting-Started)
 
 Form
-* [Form Specification](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
+* [Form Specification](https://github.com/OpenSRP/opensrp-client-native-form/wiki/Form-Specification)
 * [Building and Obtaining Data from a Form](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
 * [Adding Rules](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
 
