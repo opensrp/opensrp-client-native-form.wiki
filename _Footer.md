@@ -1,0 +1,1 @@
+Forked from [Android Native JSON Form Library](https://github.com/vijayrawatsan/android-json-form-wizard). Adapted  in love by the [OpenSRP Community](https://github.com/OpenSRP/opensrp-client-native-form/graphs/contributors) . Apache License, Version 2.0
