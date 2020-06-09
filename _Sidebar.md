@@ -3,6 +3,7 @@ Introduction
 * [Getting Started](https://github.com/OpenSRP/opensrp-client-native-form/wiki/Getting-Started)
 
 Core Features
+* [Calculations](https://github.com/OpenSRP/opensrp-client-native-form/wiki/Calculations)
 * [Multi language Support](https://github.com/OpenSRP/opensrp-client-native-form/wiki/Multi-Language-Support)
 
 Form
