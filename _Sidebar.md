@@ -1,0 +1,20 @@
+Introduction
+* [Home](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
+* [Getting Started](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
+
+Form
+* [Form Specification](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
+* [Building and Obtaining Data from a Form](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
+* [Adding Rules](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
+
+Views
+* [OpenSRP Native form widgets Specification](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
+
+  * [EditText](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
+  * [Native EditText](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
+  * [DatePicker](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
+  * [TimePicker](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
+  * [Checkbox](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
+  * [Number Selector](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
+  * [Spinner](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
+  * [Radio Group](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
