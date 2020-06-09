@@ -34,7 +34,7 @@ Here are a few instructions on how to write the JSON Form:
 ```
 
 
-The android implementation code can be found [here](#android-implementation-code)
+The android implementation code can be found [here](https://github.com/OpenSRP/opensrp-client-native-form#android-implementation-code)
 
 
 #### JSON FORM ATTRIBUTES
