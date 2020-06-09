@@ -1,6 +1,6 @@
 ## Getting Started
 
-### Setting up OpenSRP Native form in a Java Project.
+### Setting up OpenSRP Native form in a Android Project.
 
 ### Downloading from Sonatype
  
