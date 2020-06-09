@@ -12,6 +12,8 @@ Below are the features provided by this library.
 * Calculations - handling calculation on fields
 * Skip logic - hiding and showing of views depending on particular conditions
 * View validation - validating values
+* [OpenMRS](https://wiki.openmrs.org/) form metadata defination
+* [OpenMRS](https://wiki.openmrs.org/) concept mappings in JSON
 
 **Note:-** It uses [Easy Rules](https://github.com/j-easy/easy-rules/wiki), rules engine library to handle skip logic and calculations.
 
