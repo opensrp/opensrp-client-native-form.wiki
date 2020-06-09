@@ -2,6 +2,9 @@ Introduction
 * [Home](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
 * [Getting Started](https://github.com/OpenSRP/opensrp-client-native-form/wiki/Getting-Started)
 
+Core Features
+* [Multi language Support](https://github.com/OpenSRP/opensrp-client-native-form/wiki/Multi-Language-Support)
+
 Form
 * [Form Specification](https://github.com/OpenSRP/opensrp-client-native-form/wiki/Form-Specification)
 * [Building and Obtaining Data from a Form](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
