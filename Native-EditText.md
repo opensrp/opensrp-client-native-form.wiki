@@ -11,8 +11,8 @@ This is a Normal Andriod text input field that is identified by type `normal_edi
 | hint			| The hint/text displayed to the user		| no					|
 | edit_text_style		| Adds a border to the input field. The value is mostly `bordered`		| yes	|
 |edit_type		| The input type required by the field `name` - Allows the user to enter alphanumerics,  `number` - Only allows numerics |  yes	|
-| value			| Holds the user entry. Its a `string` literal. Only needed incase the field has a predifined entry otherwise its always auto generated/automatically added through code | no |
-|read_only |	Holds the read only status of a specific field.  `true` - means the user cannot entry/type anything on the field. They can only view what is presented | no |
+| value			| Holds the user entry. It's a `string` literal. Only needed in case the field has a predefined entry otherwise it's always auto-generated/automatically added through code | no |
+|read_only |	Holds the read-only status of a specific field.  `true` - means the user cannot enter/type anything on the field. They can only view what is presented | no |
 | v_regex            | Holds a validation regex. This validates the data entered in the field                            |             no                        |
 | v_numeric              |                           |    no    |
 | v_min            | Defines the minimum value that can be used as an input.  Mostly used with `edit_texts` of `edit_type = "number"`                           |             no                         |
@@ -75,10 +75,10 @@ This is a Normal Andriod text input field that is identified by type `normal_edi
 ```
 
 ### Field Validation
-`v_regex`, `v_min`, `v_max`, `v_numeric` are used to validate the field.  The `value` attributte on the mentioned JSON objects holds the validation rules required.  The `err` attributte holds the error message to be display incase the condition defined is not fulfilled/evaluates to false. 
+`v_regex`, `v_min`, `v_max`, `v_numeric` are used to validate the field.  The `value` attribute on the mentioned JSON objects holds the validation rules required.  The `err` attribute holds the error message to be displayed in case the condition defined is not fulfilled/evaluates to false. 
 
 ### Required Status 
-To make field required add `v_required` attribute with value `true`.  The text on the `err` attributte will be displayed to the user incase the field is not filled. 
+To make a field required add `v_required` attribute with value `true`.  The text on the `err` attribute will be displayed to the user in case the field is not filled. 
 
 ### Rules
 #### Calculations
