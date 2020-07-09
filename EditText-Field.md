@@ -74,10 +74,10 @@ This is a Material design text input field that is identified by type `edit_text
 ```
 
 ### Field Validation
-`v_regex`, `v_min`, `v_max`, `v_numeric` are used to validate the field.  The `value` attributte on the mentioned JSON objects holds the validation rules required.  The `err` attributte holds the error message to be display incase the condition defined is not fulfilled/evaluates to false. 
+`v_regex`, `v_min`, `v_max`, `v_numeric` are used to validate the field.  The `value` attribute on the mentioned JSON objects holds the validation rules required.  The `err` attribute holds the error message to be displayed in case the condition defined is not fulfilled/evaluates to false. 
 
 ### Required Status 
-To make field required add `v_required` attribute with value `true`.  The text on the `err` attributte will be displayed to the user incase the field is not filled. 
+To make a field required add `v_required` attribute with value `true`.  The text on the `err` attribute will be displayed to the user in case the field is not filled. 
 
 ### Rules
 #### Calculations
