@@ -51,6 +51,48 @@ Each string might have three parts for checkboxes. The three parts are as follow
 Each string might have two parts for radio buttons & spinners. The two parts are as follows `option_key:option_text` e.g `"rapid_breathing:Rapid breathing"`
 Each string might have 1 part for edit texts & date pickers. The three parts are as follows `entered/selected value` e.g `"Rapid breathing"`
 
+#### Secondary Values JSON sample
+```json
+  "secondary_value": [
+    {
+      "key": "dilation_cm",
+      "type": "edit_text",
+      "values": [
+        "9"
+      ],
+      "openmrs_attributes": {
+        "openmrs_entity_parent": "",
+        "openmrs_entity": "Amount of cervical dilation ",
+        "openmrs_entity_id": "162261"
+      }
+    },
+    {
+      "key": "dilation_cm_one",
+      "type": "check_box",
+      "values": [
+        "test:Test:true"
+      ],
+      "openmrs_attributes": {
+        "openmrs_entity_parent": "",
+        "openmrs_entity": "Amount of cervical dilation ",
+        "openmrs_entity_id": "162261"
+      }
+    },
+    {
+      "key": "dilation_cm_two",
+      "type": "native_radio",
+      "values": [
+        "test:Test"
+      ],
+      "openmrs_attributes": {
+        "openmrs_entity_parent": "",
+        "openmrs_entity": "Amount of cervical dilation ",
+        "openmrs_entity_id": "162261"
+      }
+    }
+  ]
+```
+
 ### Example JSON
 
 ```json
