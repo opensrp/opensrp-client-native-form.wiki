@@ -31,7 +31,7 @@ This is a radio button view used for selecting a single item among a list of opt
 | text                  | The option label                          |             yes                        |
 | specify_info			| The text displayed in case the option has to open up `date picker`/ `subform`		| Yes - if `extra_rel = true` otherwise no	|
 | specify_info_color		| Specifies the `specify_info` text color. Accepts RGB color codes e.g `#000000` | Yes - if `extra_rel = true` otherwise no	|
-| specify_widget		| Defines the widget to be launched when the `specify_info` is clicked.  A `date_picker` will lauch a datepicker but any other widget type e.g `native_radio`| `check_box` will launch a `subform`		| Yes - if `extra_rel = true` otherwise no	|
+| specify_widget		| Defines the widget to be launched when the `specify_info` is clicked.  A `date_picker` will launch a date picker but any other widget type e.g `native_radio`| `check_box` will launch a `subform`		| Yes - if `extra_rel = true` otherwise no	|
 |secondary_suffix		| Specifies the text to be displayed after the `subform`/`date_picker` values e.g 88 bpm |  Yes - if `extra_rel = true` otherwise no	|
 | secondary_value | Holds the values from the `date_picker` or `subform`. Only needed incase the field has a predifined entry otherwise its always auto generated/automatically added through code | no |
 |content_form	| Incase the popup required is a sub form this attributte holds the subform file name.	| Yes - if `extra_rel = true` & you need launch a subform otherwise no |
