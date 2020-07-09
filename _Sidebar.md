@@ -15,7 +15,7 @@ Form
 Views
 * [OpenSRP Native form widgets Specification](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
 
-  * [EditText](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
+  * [EditText](https://github.com/OpenSRP/opensrp-client-native-form/wiki/EditText-Field)
   * [Native EditText](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
   * [DatePicker](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
   * [TimePicker](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
