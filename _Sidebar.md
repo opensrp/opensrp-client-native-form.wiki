@@ -17,9 +17,9 @@ Views
 
   * [EditText](https://github.com/OpenSRP/opensrp-client-native-form/wiki/EditText-Field)
   * [Native EditText](https://github.com/OpenSRP/opensrp-client-native-form/wiki/Native-EditText)
+  * [Radio Buttons](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
+  * [Spinner](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
+  * [Checkbox](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
   * [DatePicker](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
   * [TimePicker](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
-  * [Checkbox](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
   * [Number Selector](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
-  * [Spinner](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
-  * [Radio Group](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
