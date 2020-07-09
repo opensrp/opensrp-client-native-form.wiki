@@ -19,9 +19,9 @@ This is a radio button view used for selecting a single item among a list of opt
 | v_required       | Status to indicate whether this field is required or not                          |             no                         |
 |relevance	| Holds the rules to show/hide the specific field.  This can use rules engine/ the line relevance _(show in the example below)_ | no |
 | calculations     | Holds the link to the rules files that has a calculation affects the field in question | no  |
-|openmrs_entity_parent | Holds the concept id of the parent concept in OpenMRS | no |
-|openmrs_entity | Holds the entity type on OpenMRS e.g `Person`, `Address`, `Concept` | no	|
-|openmrs_entity_id | Holds the concept id from OpenMRS	| no	|
+|openmrs_entity_parent | Holds the concept id of the parent concept in OpenMRS | yes |
+|openmrs_entity | Holds the entity type on OpenMRS e.g `Person`, `Address`, `Concept` | yes	|
+|openmrs_entity_id | Holds the concept id from OpenMRS	| yes	|
 
 ### Field Options attributes
 
@@ -35,8 +35,8 @@ This is a radio button view used for selecting a single item among a list of opt
 |secondary_suffix		| Specifies the text to be displayed after the `subform`/`date_picker` values e.g 88 bpm |  Yes - if `extra_rel = true` otherwise no	|
 | secondary_value | Holds the values from the `date_picker` or `subform`. Only needed incase the field has a predifined entry otherwise its always auto generated/automatically added through code | no |
 |content_form	| Incase the popup required is a sub form this attributte holds the subform file name.	| Yes - if `extra_rel = true` & you need launch a subform otherwise no |
-|openmrs_entity | Holds the entity type on OpenMRS e.g `Person`, `Address`, `Concept` | no	|
-|openmrs_entity_id | Holds the concept id from OpenMRS	| no	|
+|openmrs_entity | Holds the entity type on OpenMRS e.g `Person`, `Address`, `Concept` | yes	|
+|openmrs_entity_id | Holds the concept id from OpenMRS	| yes	|
 
 ### Secondary value attributes
 
