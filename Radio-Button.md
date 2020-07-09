@@ -1,6 +1,6 @@
-## Native EditText Field
+## Radio Buttons Field
 
-This is a Normal Andriod text input field that is identified by type `native_radio` in the JSON.
+This is a radio button view used for selecting a single item among a list of options. It is identified by type `native_radio` in the JSON.
 
 ### Field attributes
 
