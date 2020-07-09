@@ -20,9 +20,9 @@ This is a Normal Andriod text input field that is identified by type `normal_edi
 | v_required       | Status to indicate whether this field is required or not                          |             no                         |
 |relevance	| Holds the rules to show/hide the specific field.  This can use rules engine/ the line relevance _(show in the example below)_ | no |
 | calculations     | Holds the link to the rules files that has a calculation affects the field in question | no  |
-|openmrs_entity_parent | Holds the concept id of the parent concept in OpenMRS | no |
-|openmrs_entity | Holds the entity type on OpenMRS e.g `Person`, `Address`, `Concept` | no	|
-|openmrs_entity_id | Holds the concept id from OpenMRS	| no	|
+|openmrs_entity_parent | Holds the concept id of the parent concept in OpenMRS | yes |
+|openmrs_entity | Holds the entity type on OpenMRS e.g `Person`, `Address`, `Concept` | yes	|
+|openmrs_entity_id | Holds the concept id from OpenMRS	| yes	|
 
 ### Example JSON
 
