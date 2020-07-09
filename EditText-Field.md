@@ -10,8 +10,8 @@ This is a Material design text input field that is identified by type `edit_text
 | type                  | Type of the field                          |             yes                        |
 | hint			| The hint/text displayed to the user		| no					|
 |edit_type		| The input type required by the field `name` - Allows the user to enter alphanumerics,  `number` - Only allows numerics |  yes	|
-| value			| Holds the user entry. Its a `string` literal. Only needed incase the field has a predifined entry otherwise its always auto generated/automatically added through code | no |
-|read_only |	Holds the read only status of a specific field.  `true` - means the user cannot entry/type anything on the field. They can only view what is presented | no |
+| value			| Holds the user entry. It's a `string` literal. Only needed in case the field has a predefined entry otherwise it's always auto-generated/automatically added through code | no |
+|read_only |	Holds the read-only status of a specific field.  `true` - means the user cannot enter/type anything on the field. They can only view what is presented | no |
 | v_regex            | Holds a validation regex. This validates the data entered in the field                            |             no                        |
 | v_numeric              |                           |    no    |
 | v_min            | Defines the minimum value that can be used as an input.  Mostly used with `edit_texts` of `edit_type = "number"`                           |             no                         |
