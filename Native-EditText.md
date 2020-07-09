@@ -32,7 +32,7 @@ This is a Normal Andriod text input field that is identified by type `normal_edi
   "openmrs_entity_parent": "",
   "openmrs_entity": "",
   "openmrs_entity_id": "",
-  "type": "edit_text",
+  "type": "normal_edit_text",
   "hint": "User Last name",
   "edit_type": "name",
   "value":"Doe",
