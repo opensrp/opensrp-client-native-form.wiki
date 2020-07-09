@@ -1,6 +1,6 @@
-## Radio Button Field
+## Native EditText Field
 
-This is a radio button view used for selecting a single item among a list of options. It is identified by type `native_radio` in the JSON.
+This is a Normal Andriod text input field that is identified by type `native_radio` in the JSON.
 
 ### Field attributes
 
@@ -14,7 +14,7 @@ This is a radio button view used for selecting a single item among a list of opt
 |extra_rel	| Denotes whether the radio button has an option that requires extra relevance. The values are either `true`/`false`. This is mostly used when an option opens up a `subform` or a `date picker`	| no |
 |has_extra_rel	| Specifies the key of the radio button options that require extra relevance. | Yes - if `extra_rel = true` otherwise no | 
 |options	 | Holds the JSON array of the answers to be selected by the user | yes |
-| value			| Holds the user entry. It's a `string` literal. Only needed in case the field has a predefined entry otherwise it's always auto-generated/automatically added through code | no |
+| value			| Holds the user entry. It's a `string` literal, which is the `key` of the selected option. Only needed in case the field has a predefined entry otherwise it's always auto-generated/automatically added through code | no |
 |read_only |	Holds the read-only status of a specific field.  `true` - means the user cannot enter/type anything on the field. They can only view what is presented | no |
 | v_required       | Status to indicate whether this field is required or not                          |             no                         |
 |relevance	| Holds the rules to show/hide the specific field.  This can use rules engine/ the line relevance _(show in the example below)_ | no |
@@ -33,9 +33,23 @@ This is a radio button view used for selecting a single item among a list of opt
 | specify_info_color		| Specifies the `specify_info` text color. Accepts RGB color codes e.g `#000000` | Yes - if `extra_rel = true` otherwise no	|
 | specify_widget		| Defines the widget to be launched when the `specify_info` is clicked.  A `date_picker` will lauch a datepicker but any other widget type e.g `native_radio`| `check_box` will launch a `subform`		| Yes - if `extra_rel = true` otherwise no	|
 |secondary_suffix		| Specifies the text to be displayed after the `subform`/`date_picker` values e.g 88 bpm |  Yes - if `extra_rel = true` otherwise no	|
+| secondary_value | Holds the values from the `date_picker` or `subform`. Only needed incase the field has a predifined entry otherwise its always auto generated/automatically added through code | no |
 |content_form	| Incase the popup required is a sub form this attributte holds the subform file name.	| Yes - if `extra_rel = true` & you need launch a subform otherwise no |
 |openmrs_entity | Holds the entity type on OpenMRS e.g `Person`, `Address`, `Concept` | no	|
 |openmrs_entity_id | Holds the concept id from OpenMRS	| no	|
+
+### Secondary value attributes
+
+| Field Attribute        | Usage                                      | Required                               |
+| ----------------------|:-------------------------------------------|:---------------------------------------|
+| key                  | Unique of the field on the subform                         |             yes                        |
+| type                  | Type of the field on the subform                          |             yes                        |
+| values			| A JSON array of the selected/entered values of the specified widget/field		| yes	|
+
+### Seconday value `values` string design
+Each string might have three parts for checkboxes. The three parts are as follows `option_key:option_text:option_value` e.g `"rapid_breathing:Rapid breathing:true"`
+Each string might have two parts for radio buttons & spinners. The two parts are as follows `option_key:option_text` e.g `"rapid_breathing:Rapid breathing"`
+Each string might have 1 part for edit texts & date pickers. The three parts are as follows `entered/selected value` e.g `"Rapid breathing"`
 
 ### Example JSON
 
@@ -100,7 +114,7 @@ To make a field required add `v_required` attribute with value `true`.  The text
 
 ### Rules
 #### Calculations
-```json
+```
   "calculation": {
     "rules-engine": {
       "ex-rules": {
@@ -112,7 +126,7 @@ To make a field required add `v_required` attribute with value `true`.  The text
 The block above shows the rules engine relevance block. 
 
 #### Relevance
-```json
+```
 "relevance": {
     "rules-engine": {
       "ex-rules": {
