@@ -94,25 +94,24 @@ This is an android spinner field view that is identified by type `spinner` in th
   "openmrs_entity_id": "161641AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
   "openmrs_data_type": "select one",
   "type": "spinner",
-  "label": "Any delivery complications?",
+  "hint": "Any delivery complications?",
   "read_only": true,
   "editable": true,
   "options": [
     {
       "key": "none",
       "text": "None",
-      "value": false,
       "openmrs_entity": "",
       "openmrs_entity_id": ""
     },
     {
       "key": "severe_bleeding",
       "text": "Severe bleeding/Hemorrhage",
-      "value": false,
       "openmrs_entity": "",
       "openmrs_entity_id": ""
     }
   ],
+"value":"severe_bleeding"
   "v_required": {
     "value": "false"
   },
