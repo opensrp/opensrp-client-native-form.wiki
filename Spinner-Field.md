@@ -111,7 +111,7 @@ This is an android spinner field view that is identified by type `spinner` in th
       "openmrs_entity_id": ""
     }
   ],
-"value":"severe_bleeding"
+"value":"severe_bleeding",
   "v_required": {
     "value": "false"
   },
