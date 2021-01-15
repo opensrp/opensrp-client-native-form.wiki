@@ -20,6 +20,6 @@ Views
   * [Radio Button](https://github.com/OpenSRP/opensrp-client-native-form/wiki/Radio-Button)
   * [Spinner](https://github.com/OpenSRP/opensrp-client-native-form/wiki/Spinner-Field)
   * [Checkbox](https://github.com/OpenSRP/opensrp-client-native-form/wiki/CheckBox-Field)
-  * [DatePicker](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
+  * [DatePicker](https://github.com/OpenSRP/opensrp-client-native-form/wiki/Date-picker-Field)
   * [TimePicker](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
   * [Number Selector](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
