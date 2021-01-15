@@ -12,6 +12,7 @@ This is a Material design date selection input field that is identified by type 
 |expanded		| Determines whether the whole month calender is shown or just the date selection popup is displayed. If set to `true` then the whole calendar is displayed. If set to `false` then only the date selector popup is displayed |  yes	|
 | value			| Holds the user entry. It's a `string` literal. Only needed in case the field has a predefined entry otherwise it's always auto-generated/automatically added through code | no |
 |read_only |	Holds the read-only status of a specific field.  `true` - means the user cannot enter/type anything on the field. They can only view what is presented | no |
+| default            | Holds the value of the default date if any                          |             no                        |
 | duration            | Calculates the time period between the date selected and the date today e.g, if the date selected, is 2021-01-01 and the date today is 2021-01-04 then the duration will be 3days or 0 years depending on the field.                          |             no                        |
 | duration.label              |    Hold the texts that will be the postfix to the calculated period e.g age                       |    no    |
 | min_date            | Defines the minimum date the that can be selected on the date picker                           |             no                         |
