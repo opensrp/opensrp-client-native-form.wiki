@@ -17,7 +17,7 @@ This is a Material design date selection input field that is identified by type 
 | min_date            | Defines the minimum date the that can be selected on the date picker                           |             no                         |
 | max_date			| Defines the maximum date that can be selected on the date picker	| no	|
 | v_required       | Status to indicate whether this field is required or not                          |             no                         |
-|relevance	| Holds the rules to show/hide the specific field.  This can use rules engine/ the line relevance _(show in the example below)_ | no |
+|relevance	| Holds the rules to show/hide the specific field.  This can use rules engine/ the line relevance | no |
 | calculations     | Holds the link to the rules files that has a calculation affects the field in question | no  |
 |openmrs_entity_parent | Holds the concept id of the parent concept in OpenMRS | yes |
 |openmrs_entity | Holds the entity type on OpenMRS e.g `Person`, `Address`, `Concept` | yes	|
