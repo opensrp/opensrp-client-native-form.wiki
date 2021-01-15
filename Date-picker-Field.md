@@ -1,6 +1,6 @@
 ## Date Picker Field
 
-This is a Material design text input field that is identified by type `edit_text` in the JSON.
+This is a Material design date selection input field that is identified by type `date_picker` in the JSON.
 
 ### Field attributes
 
@@ -9,13 +9,13 @@ This is a Material design text input field that is identified by type `edit_text
 | key                  | Unique of the field                          |             yes                        |
 | type                  | Type of the field                          |             yes                        |
 | hint			| The hint/text displayed to the user		| no					|
-|edit_type		| The input type required by the field `name` - Allows the user to enter alphanumerics,  `number` - Only allows numerics |  yes	|
+|expanded		| Determines whether the whole month calender is shown or just the date selection popup is displayed. If set to `true` then the whole calendar is displayed. If set to `false` then only the date selector popup is displayed |  yes	|
 | value			| Holds the user entry. It's a `string` literal. Only needed in case the field has a predefined entry otherwise it's always auto-generated/automatically added through code | no |
 |read_only |	Holds the read-only status of a specific field.  `true` - means the user cannot enter/type anything on the field. They can only view what is presented | no |
-| v_regex            | Holds a validation regex. This validates the data entered in the field                            |             no                        |
-| v_numeric              |                           |    no    |
-| v_min            | Defines the minimum value that can be used as an input.  Mostly used with `edit_texts` of `edit_type = "number"`                           |             no                         |
-| v_max			| Defines the maximum value that can be used as an input.  Mostly used with `edit_texts` of `edit_type = "number"`	| no	|
+| duration            | Calculates the time period between the date selected and the date today e.g, if the date selected, is 2021-01-01 and the date today is 2021-01-04 then the duration will be 3days or 0 years depending on the field.                          |             no                        |
+| duration.label              |    Hold the texts that will be the postfix to the calculated period e.g age                       |    no    |
+| min_date            | Defines the minimum date the that can be selected on the date picker                           |             no                         |
+| max_date			| Defines the maximum date that can be selected on the date picker	| no	|
 | v_required       | Status to indicate whether this field is required or not                          |             no                         |
 |relevance	| Holds the rules to show/hide the specific field.  This can use rules engine/ the line relevance _(show in the example below)_ | no |
 | calculations     | Holds the link to the rules files that has a calculation affects the field in question | no  |
@@ -27,39 +27,28 @@ This is a Material design text input field that is identified by type `edit_text
 
 ```json
 {
-  "key": "user_last_name",
+  "key": "user_date",
   "openmrs_entity_parent": "",
   "openmrs_entity": "",
   "openmrs_entity_id": "",
-  "type": "edit_text",
-  "hint": "User Last name",
-  "edit_type": "name",
-  "value":"Doe",
-  "read_only": true,
+  "type": "date_picker",
+  "hint": "User DOB",
+  "expanded": false,
+  "duration": {
+    "label": "Age"
+  },
+  "default": "12-12-2015",
+  "min_date": "today-5y",
+  "max_date": "today",
   "v_required": {
     "value": "true",
-    "err": "Please enter the last name"
-  },
-  "v_regex": {
-    "value": "[A-Za-z\\s\\.\\-]*",
-    "err": "Please enter a valid name"
-  },
-  "v_numeric": {
-    "value": "true",
-    "err": ""
-  },
-  "v_min": {
-    "value": "30",
-    "err": "Weight must be equal or greater than 30"
-  },
-  "v_max": {
-    "value": "180",
-    "err": "Weight must be equal or less than 180"
+    "err": "Please enter the date of birth"
   },
   "relevance": {
-    "step1:user_first_name": {
-      "type": "string",
-      "ex": "equalTo(., \"test\")"
+    "rules-engine": {
+      "ex-rules": {
+        "rules-file": "sample-relevance-rules.yml"
+      }
     }
   },
   "calculation": {
@@ -74,7 +63,10 @@ This is a Material design text input field that is identified by type `edit_text
 ```
 
 ### Field Validation
-`v_regex`, `v_min`, `v_max`, `v_numeric` are used to validate the field.  The `value` attribute on the mentioned JSON objects holds the validation rules required.  The `err` attribute holds the error message to be displayed in case the condition defined is not fulfilled/evaluates to false. 
+`min_date`, `max_date` are used to validate the field.
+
+`min_date` --- Holds the minimum date that the date picker can display/allow.
+`max_date` --- Holds the maximum date the date picker can display/allow.
 
 ### Required Status 
 To make a field required add `v_required` attribute with value `true`.  The text on the `err` attribute will be displayed to the user in case the field is not filled. 
