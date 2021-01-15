@@ -21,7 +21,7 @@ Views
   * [Spinner](https://github.com/OpenSRP/opensrp-client-native-form/wiki/Spinner-Field)
   * [Checkbox](https://github.com/OpenSRP/opensrp-client-native-form/wiki/CheckBox-Field)
   * [Date Picker](https://github.com/OpenSRP/opensrp-client-native-form/wiki/Date-picker-Field)
-  * [Time Picker](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
+  * [Time Picker](https://github.com/OpenSRP/opensrp-client-native-form/wiki/Time-Picker-field)
   * [Number Selector](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
   * [Barcode](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
   * [Buttons Selector](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
