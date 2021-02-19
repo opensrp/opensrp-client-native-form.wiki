@@ -9,7 +9,7 @@ This is an android view that is identified by type `toaster_notes` in the JSON.
 | key                  | Unique of the field                          |             yes                        |
 | type                  | Type of the field                          |             yes                        |
 | text			| The text to be displayed on the android view		| yes					|
-| toaster_type			| Determines what kind of toaster note to display. We have had 4 types `info` (bluish), `warning` (yellow), `danger` (red), `positive` (green) | yes |
+| toaster_type			| Determines what kind of toaster note to display. We have had 4 types `info` (bluish), `warning` (yellow), `problem` (red), `positive` (green) | yes |
 |text_color |	Helps set a different text colour other than the one set for the predefined toaster notes | no |
 |toaster_info_text	| Holds the text to be displayed on the info icon popup in case it's available | no |
 |toaster_info_title	| Holds the text to use as the info icon popup title | no |
