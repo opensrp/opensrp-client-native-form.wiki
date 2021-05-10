@@ -9,7 +9,7 @@ Core Features
 
 Form
 * [Form Specification](https://github.com/OpenSRP/opensrp-client-native-form/wiki/Form-Specification)
-* [Building and Obtaining Data from a Form](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
+* [Starting & Obtaining Data from a Form](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
 * [Adding Rules](https://github.com/OpenSRP/opensrp-client-native-form/wiki/Adding-Form-Rules)
 
 Views
