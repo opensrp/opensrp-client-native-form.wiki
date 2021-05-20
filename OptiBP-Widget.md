@@ -10,8 +10,8 @@ This widget will launch the OptiBP app to read systolic and diastolic BP reading
 | type                  | Type of the field                          |             yes                        |
 | label			| OptiBP widget label		| yes					|
 | optibp_button_bg_color| Background color of the OptiBP launch button | no |
-| optibp_button_text_color | Text color of the OptiBP launch button | no |
-| optibp_data	| JSON Array containing clientid and clientOpenSRPId | yes |
+| optibp_button_text_color | Text-color of the OptiBP launch button | no |
+| optibp_data	| JSON object containing clientid and clientOpenSRPId | yes |
 | fields_to_use_value	| Contains the keys of fields on which BP reading will be populated | yes |
 | relevance	| Holds the rules to show/hide the specific field.  This can use rules engine/ the line relevance | no |
 | calculations     | Holds the link to the rules files that has a calculation that affects the field in question | no  |
@@ -52,7 +52,9 @@ This widget will launch the OptiBP app to read systolic and diastolic BP reading
 ```
 
 ### Required Status
-To make a field required add `v_required` attribute with value `true`.  The text on the `err` attribute will be displayed to the user in case the field is not filled.
+`optibp_data` --- This field should be populated programmatically before starting the form. It should contain the `clientId` and `clientOpenSRPId` JSON Object. `FormUtils.createOptiBPDataObject(clientId, clientOpenSRPId)` utils method can be used which will return the required object.
+
+`fields_to_use_value` --- This field should contain a JSON Array of keys of the fields on which BP readings will be populated. The index 0 should have the key of systolic BP reading field and index 1 should have the diastolic BP reading field key.
 
 ### Rules
 #### Calculations
