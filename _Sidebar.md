@@ -34,3 +34,4 @@ Views
   * [Label](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
   * [RDT Capture](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
   * [TreeView](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
+  * [OptiBP Widget](https://github.com/opensrp/opensrp-client-native-form/wiki/OptiBP-Widget)
