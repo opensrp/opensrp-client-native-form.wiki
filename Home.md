@@ -11,7 +11,7 @@ Below are the features provided by this library.
 
 * [OpenMRS](https://wiki.openmrs.org/) form metadata defination
 * [OpenMRS](https://wiki.openmrs.org/) concept mappings in JSON
-* View generation. Currently supports the generation of the following widgets (`EditText`, `RadioButtons`, `Spinner`, `NumberSelector`, `DatePicker`, `MaterialEditText`, `Barcode`, `Checkbox`, `Buttons`, `CountDownTimer`, `TimePicker`, `ExpansionPanel`, `FingerPrint`, `GPS`, `ImagePicker`, `ImageView`,`Label`, `MultiSelectList`, `RDTcapture`, `RepeatingGroup`, `Section`, `ToasterNotes`, `TreeView`)
+* View generation. Currently supports the generation of the following widgets (`EditText`, `RadioButtons`, `Spinner`, `NumberSelector`, `DatePicker`, `MaterialEditText`, `Barcode`, `Checkbox`, `Buttons`, `CountDownTimer`, `TimePicker`, `ExpansionPanel`, `FingerPrint`, `GPS`, `ImagePicker`, `ImageView`,`Label`, `MultiSelectList`, `RDTcapture`, `RepeatingGroup`, `Section`, `ToasterNotes`, `TreeView`, `OptiBP Widget`)
 * [Calculations](https://github.com/OpenSRP/opensrp-client-native-form/wiki/Calculations) - handling calculation on fields
 * [Skip Logic/Relevance](https://github.com/OpenSRP/opensrp-client-native-form/wiki/Skip-Logic-Relevance---View-visibility-toggle) - hiding and showing of views depending on particular conditions
 * View validation - validating values
