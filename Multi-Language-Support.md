@@ -50,7 +50,7 @@ For a form named `example_form` the generated assets will follow the following n
 
 The properties file can then be copied over to the `resources` folder of your Android project under `src/main`. The placeholder-injected JsonForm will typically be copied over to the `assets` folder of your Android project (although not mandatory).
 
-#MLS for Database Strings
+# MLS for Database Strings
 Android Support Client wishing to translate database keys or strings should take into account the following
 1. In native form a there exists a method translateDatabaseString in class NativeFormLangUtils. The functions accepts string to translate and context.
 2. The string has to meet the following criteria:
