@@ -55,7 +55,7 @@ Android Support Client wishing to translate database keys or strings should take
 1. In native form library there exists a method called translateDatabaseString in class NativeFormLangUtils. The function accepts  as string to translate and a context which is an instance of Android Intent Context.
 2. The string has to meet the following criteria:
 i). should be separated by . (dot)
-ii) The first index should be the same as the resource bundle name which contains keys and value to translate. e.g anc_profile.danger_signs.danger_none.text.Here anc_profile is the resource bundle name
-iii) Should be a .text extension
+ii). The first index should be the same as the resource bundle name which contains keys and value to translate. e.g anc_profile.danger_signs.danger_none.text.Here anc_profile is the resource bundle name
+iii). Should be a .text extension
 iv) Should exist in the resource bundle name specified. If not, an exception is thrown.
 3. The function will take care of MLS support based on the context passed. Default is en or if context is null. i.e If context has fr as the locale and resource bundle name is anc_profile_fr then it will locate the key and if exists return the value as a string.
