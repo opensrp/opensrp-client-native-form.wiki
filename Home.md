@@ -1,6 +1,6 @@
 # About this wiki
 
-This wiki contains documentation for OpenSRP Native form from version 1.x
+This wiki contains documentation for OpenSRP Native form from version 3.x
 
 ## What is OpenSRP Native form 
 
