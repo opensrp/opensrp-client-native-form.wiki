@@ -51,11 +51,25 @@ For a form named `example_form` the generated assets will follow the following n
 The properties file can then be copied over to the `resources` folder of your Android project under `src/main`. The placeholder-injected JsonForm will typically be copied over to the `assets` folder of your Android project (although not mandatory).
 
 # MLS for Database Strings
+
 Android Support Client wishing to translate database keys or strings should take into account the following
-1. In native form library there exists a method called translateDatabaseString in class NativeFormLangUtils. The function accepts  as string to translate and a context which is an instance of Android Intent Context.
+1. In native form library there exists a method called `translateDatabaseString` in class `NativeFormLangUtils`. The function accepts  as string to translate and a context which is an instance of Android Intent Context.
 2. The string has to meet the following criteria:
-- should be separated by . (dot)
-- The first index should be the same as the resource bundle name which contains keys and value to translate. e.g anc_profile.danger_signs.danger_none.text.Here anc_profile is the resource bundle name
-- Should be a .text extension
+- should be separated by `. (dot)`
+- The first index should be the same as the resource bundle name which contains keys and value to translate. e.g `anc_profile.danger_signs.danger_none.text`.Here `anc_profile` is the resource bundle name
+- Should be a `.text` extension
 iv) Should exist in the resource bundle name specified. If not, an exception is thrown.
 3. The function will take care of MLS support based on the context passed. Default is en or if context is null. i.e If context has fr as the locale and resource bundle name is anc_profile_fr then it will locate the key and if exists return the value as a string.
+
+Code to translate string from database
+ `  public static String translateDatabaseString(String key, Context context) {`
+        `String resourceBundleName = key.split("\\.")[0].trim();`
+        `Locale currLocale = context == null ? Locale.getDefault() : getLocale(context);`
+        `ResourceBundle resourceBundle = ResourceBundle.getBundle(resourceBundleName, currLocale);`
+        `if (!resourceBundle.containsKey(key)) {`
+            `Timber.e("Could not translate String %s. String not found in resource bundle %s ", key, resourceBundleName);`
+            `return "";`
+        `}`
+        `return resourceBundle.getString(key);`
+
+    `}`
