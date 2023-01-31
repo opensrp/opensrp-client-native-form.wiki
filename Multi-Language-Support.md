@@ -61,15 +61,24 @@ Android Support Client wishing to translate database keys or strings should take
 iv) Should exist in the resource bundle name specified. If not, an exception is thrown.
 3. The function will take care of MLS support based on the context passed. Default is en or if context is null. i.e If context has fr as the locale and resource bundle name is anc_profile_fr then it will locate the key and if exists return the value as a string.
 
-Code to translate string from database
- `  public static String translateDatabaseString(String key, Context context) {`
-        `String resourceBundleName = key.split("\\.")[0].trim();`
-        `Locale currLocale = context == null ? Locale.getDefault() : getLocale(context);`
-        `ResourceBundle resourceBundle = ResourceBundle.getBundle(resourceBundleName, currLocale);`
-        `if (!resourceBundle.containsKey(key)) {`
-            `Timber.e("Could not translate String %s. String not found in resource bundle %s ", key, resourceBundleName);`
-            `return "";`
-        `}`
-        `return resourceBundle.getString(key);`
+Code snippet to translate string from database
+ ```java 
+ /**
+     * @param key     is the string to translate e.g anc_profile.step4.text
+     *                This key has a first item of anc_profile which is the resource bundle name. For this to work, rename texts with bundle_name as the first item separated by .
+     * @param context this is the application context which is an instance of Android.intent.Context
+     * @return The value as a string depending on locale if found
+     */
 
-    `}`
+    public static String translateDatabaseString(String key, Context context) {
+        String resourceBundleName = key.split("\\.")[0].trim();
+        Locale currLocale = context == null ? Locale.getDefault() : getLocale(context);
+        ResourceBundle resourceBundle = ResourceBundle.getBundle(resourceBundleName, currLocale);
+        if (!resourceBundle.containsKey(key)) {
+            Timber.e("Could not translate String %s. String not found in resource bundle %s ", key, resourceBundleName);
+            return "";
+        }
+        return resourceBundle.getString(key);
+
+    }
+```
