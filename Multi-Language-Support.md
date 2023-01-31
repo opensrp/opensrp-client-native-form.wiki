@@ -59,9 +59,9 @@ Android Support Client wishing to translate database keys or strings should take
 - The first index should be the same as the resource bundle name which contains keys and value to translate. e.g `anc_profile.danger_signs.danger_none.text`.Here `anc_profile` is the resource bundle name
 - Should be a `.text` extension
 iv) Should exist in the resource bundle name specified. If not, an exception is thrown.
-3. The function will take care of MLS support based on the context passed. Default is en or if context is null. i.e If context has fr as the locale and resource bundle name is anc_profile_fr then it will locate the key and if exists return the value as a string.
+3. The function will take care of MLS support based on the `context` passed. Default is `en` or if `context` is null. i.e If context has fr as the locale and resource bundle name is `anc_profile_fr` then it will locate the key and if exists return the value as a string.
 
-Code snippet to translate string from database
+Code snippet to translate a string from database
  ```java 
  /**
      * @param key     is the string to translate e.g anc_profile.step4.text
