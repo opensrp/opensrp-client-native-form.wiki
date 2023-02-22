@@ -8,10 +8,11 @@ This widget implements [kujaku mapview](https://github.com/onaio/kujaku) (which 
 
 Geowidget can offer more features like drawing polygons and estimate size of a map section.
 
-It Allows customisation
-1. Use tiles from different tile servers eg. Digital Globe for Reveal
-2. Supports GeoJSON
-3. Extendable
+It 
+1. Allows customisation
+2. Use tiles from different tile servers eg. Digital Globe for Reveal
+3. Supports GeoJSON
+4. Extendable
 
 ## How to set it up
 1. Add the library as a dependency
