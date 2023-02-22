@@ -32,7 +32,7 @@ It Allows customisation
    * Custom style
  
 
-## XML Set up
+## XML set up
 ```xml <?xml version="1.0" encoding="utf-8"?>
 <org.smartregister.reveal.view.RevealMapView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
@@ -47,7 +47,7 @@ It Allows customisation
 
 
 
-## JSON CONFIGS
+## Sample Json configs
 Below is a sample JSON Config to use geowidget (Some tags and blocks are subject to change based on need basis)
 
 ```json
