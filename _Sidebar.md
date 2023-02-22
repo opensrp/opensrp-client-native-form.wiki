@@ -35,3 +35,4 @@ Views
   * [RDT Capture](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
   * [TreeView](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
   * [OptiBP Widget](https://github.com/opensrp/opensrp-client-native-form/wiki/OptiBP-Widget)
+  * [Geo Widget](https://github.com/opensrp/opensrp-client-native-form/wiki/Geo-Widget)
