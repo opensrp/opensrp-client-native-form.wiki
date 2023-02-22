@@ -340,8 +340,6 @@ mapboxMap.addSource(pointsSource);
 What a mapbox style with layer styling looks like?
 
 ```json
-    ...
-
         {
             "id": "red and blue kids - ",
             "type": "symbol",
