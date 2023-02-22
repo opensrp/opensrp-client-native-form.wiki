@@ -32,7 +32,7 @@ Views
   * [Finger Prints](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
   * [Image Picker](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
   * [Label](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
-  * [RDT Capture](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
+  * [RDT Capture](https://github.com/OpenSRP/opensrp-client-native-form/wiki/RDT-Capture)
   * [TreeView](https://github.com/OpenSRP/opensrp-client-native-form/wiki)
   * [OptiBP Widget](https://github.com/opensrp/opensrp-client-native-form/wiki/OptiBP-Widget)
   * [Geo Widget](https://github.com/opensrp/opensrp-client-native-form/wiki/Geo-Widget)
