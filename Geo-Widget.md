@@ -265,7 +265,7 @@ To cache styles in local storage when using the MapActivity
 To fetch tiles and styles from Mapbox
 To use enable use of Google Location services when retrieving the user’s location
 
-## How to feed it data
+## How to feed it with data
 
 To provide data to `KujakuMapView` you initially set a Mapbox style, the `KujakuMapView` comes with its default style referenced by it’s style url. This style can contain all the styling and data required. For more go to [https://www.mapbox.com/studio/](https://www.mapbox.com/studio/).
 
